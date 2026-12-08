@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Metro Dash 3D - Endless Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <!-- HUD Superior -->
+  <div id="hud" class="hidden">
+    <div class="hud-left">
+      <div class="stat-box multiplier" id="multiplier-box">1x</div>
+      <div class="stat-box score">
+        <span class="label">PONTOS</span>
+        <span id="score-val">000000</span>
+      </div>
+    </div>
+    <div class="hud-right">
+      <div class="stat-box coins">
+        <span class="coin-icon">●</span>
+        <span id="coins-val">0</span>
+      </div>
+      <div id="powerup-bars"></div>
+    </div>
+  </div>
+
+  <!-- Indicador de Hoverboard -->
+  <div id="board-hint" class="hidden">
+    [ESPAÇO / 2x TOQUE] PRANCHA PRONTA
+  </div>
+
+  <!-- Tela Inicial -->
+  <div id="start-screen" class="overlay">
+    <div class="card">
+      <h1 class="title">METRO <span>DASH</span></h1>
+      <p class="subtitle">Desvie dos trens, colete moedas e sobreviva!</p>
+      <div class="controls-guide">
+        <div>⬅️ ➡️ / A D : Trocar pista</div>
+        <div>⬆️ / W : Pular (sobe rampas)</div>
+        <div>⬇️ / S : Rolar / Cair rápido</div>
+        <div>ESPAÇO / 2x Toque : Hoverboard</div>
+      </div>
+      <div class="best-record">Recorde: <span id="start-best">0</span></div>
+      <button id="btn-start" class="btn-primary">CORRER AGORA</button>
+    </div>
+  </div>
+
+  <!-- Tela de Game Over -->
+  <div id="gameover-screen" class="overlay hidden">
+    <div class="card">
+      <h2 class="gameover-title">PEGO PELO GUARDA!</h2>
+      <div class="results">
+        <p>Pontuação: <strong id="final-score">0</strong></p>
+        <p>Moedas: <strong id="final-coins">0</strong></p>
+        <p>Melhor Marca: <strong id="final-best">0</strong></p>
+      </div>
+      <button id="btn-restart" class="btn-primary">JOGAR NOVAMENTE</button>
+    </div>
+  </div>
+
+  <!-- Three.js via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
